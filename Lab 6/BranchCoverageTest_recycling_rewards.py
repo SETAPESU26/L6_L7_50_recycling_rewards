@@ -91,3 +91,4 @@ def test_slot_status_morning_non_holiday_open():
 def test_slot_status_evening_holiday_open():
     # Branch: is_morning=False (cutoff=10), is_holiday=True (cutoff=25), open
     assert slot_status(25, is_morning=False, is_holiday=True) == "open"
+
